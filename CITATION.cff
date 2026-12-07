@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite the article below."
+title: "The effect of police deployment strategy on emergency response times: agent-based model materials"
+authors:
+  - family-names: Verlaan
+    given-names: Tim
+    orcid: "https://orcid.org/0000-0002-3048-5817"
+  - family-names: Birks
+    given-names: Daniel
+  - family-names: van der Mei
+    given-names: Rob
+repository-code: "https://github.com/timverlaan/abm"
+url: "https://osf.io/yrwdp"
+keywords:
+  - agent-based modelling
+  - police deployment
+  - emergency response time
+  - criminology
+preferred-citation:
+  type: article
+  title: "The effect of police deployment strategy on emergency response times: An agent-based modelling investigation"
+  authors:
+    - family-names: Verlaan
+      given-names: Tim
+      orcid: "https://orcid.org/0000-0002-3048-5817"
+    - family-names: Birks
+      given-names: Daniel
+    - family-names: van der Mei
+      given-names: Rob
+  journal: "Journal of Quantitative Criminology"
+  year: 2025
+  doi: "10.1007/s10940-025-09643-5"
