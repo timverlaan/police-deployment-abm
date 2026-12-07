@@ -9,7 +9,7 @@ authors:
     given-names: Daniel
   - family-names: van der Mei
     given-names: Rob
-repository-code: "https://github.com/timverlaan/abm"
+repository-code: "https://github.com/timverlaan/police-deployment-abm"
 url: "https://osf.io/yrwdp"
 keywords:
   - agent-based modelling
