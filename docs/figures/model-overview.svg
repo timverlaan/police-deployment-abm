@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 718" width="1000" height="718" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+<title id="t">Police deployment ABM: overview</title>
+<desc id="d">Pipeline: police calls-for-service data are filtered, imputed and converted into model input; Basisteam shapefiles and the OpenStreetMap street network become the model environment. The NetLogo model simulates calls and police units for each combination of deployment strategy and police capacity and writes a dispatch event log, from which response-time outcomes are computed.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker>
+<marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/></marker>
+</defs>
+<rect width="1000" height="718" fill="#ffffff"/>
+<text x="24" y="36" font-size="20" fill="#1f4e79" font-weight="700" text-anchor="start">Police deployment and emergency response times: model overview</text>
+<text x="24" y="58" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">Agent-based model of District Utrecht-Oost (the Netherlands), 2019 · Verlaan, Birks &amp; van der Mei (2025)</text>
+<text x="24" y="92" font-size="11.5" fill="#1f4e79" font-weight="700" text-anchor="start">INPUT DATA</text>
+<line x1="24" y1="99" x2="238" y2="99" stroke="#1f4e79" stroke-width="1.2" opacity="0.35"/>
+<text x="262" y="92" font-size="11.5" fill="#1f4e79" font-weight="700" text-anchor="start">PRE-PROCESSING</text>
+<line x1="262" y1="99" x2="482" y2="99" stroke="#1f4e79" stroke-width="1.2" opacity="0.35"/>
+<text x="514" y="92" font-size="11.5" fill="#1f4e79" font-weight="700" text-anchor="start">AGENT-BASED MODEL · NETLOGO 6.2.2</text>
+<line x1="514" y1="99" x2="750" y2="99" stroke="#1f4e79" stroke-width="1.2" opacity="0.35"/>
+<text x="782" y="92" font-size="11.5" fill="#1f4e79" font-weight="700" text-anchor="start">OUTPUT AND ANALYSIS</text>
+<line x1="782" y1="99" x2="976" y2="99" stroke="#1f4e79" stroke-width="1.2" opacity="0.35"/>
+<rect x="262" y="114" width="220" height="123.9" rx="8" fill="#f3f0fa" stroke="#b3a6d6" stroke-width="1.3"/>
+<text x="272" y="136.825" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">Select reactive calls</text>
+<text x="272" y="158.375" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Police-dispatched calls handled</text>
+<text x="272" y="175.25" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">by standard response units; data</text>
+<text x="272" y="192.125" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">errors removed.</text>
+<text x="272" y="209.0" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">72,649 → 30,380 incidents</text>
+<text x="272" y="225.875" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">113,959 → 38,893 dispatches</text>
+<rect x="262" y="257.925" width="220" height="74.0" rx="8" fill="#f3f0fa" stroke="#b3a6d6" stroke-width="1.3"/>
+<text x="272" y="280.75" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">Impute missing ‘arrived’</text>
+<text x="272" y="298.3" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">times</text>
+<text x="272" y="319.85" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Multiple imputation (MICE).</text>
+<rect x="262" y="351.9" width="220" height="107.0" rx="8" fill="#f3f0fa" stroke="#b3a6d6" stroke-width="1.3"/>
+<text x="272" y="374.72499999999997" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">Convert to model input</text>
+<text x="272" y="396.275" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Per call: start (seconds since 1</text>
+<text x="272" y="413.15" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Jan 2019), priority (1 or 2),</text>
+<text x="272" y="430.025" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">units required, on-scene time</text>
+<text x="272" y="446.9" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">per unit, x/y on the network.</text>
+<line x1="372.0" y1="237.925" x2="372.0" y2="255.925" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="372.0" y1="331.9" x2="372.0" y2="349.9" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="24" y="114" width="214" height="124.6" rx="8" fill="#eef3f8" stroke="#9db4cc" stroke-width="1.3"/>
+<text x="34" y="136.825" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">Calls for service (police</text>
+<text x="34" y="154.375" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">GMS)</text>
+<text x="34" y="175.92499999999998" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Incidents: received time,</text>
+<text x="34" y="192.79999999999998" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">priority, location.</text>
+<text x="34" y="209.67499999999998" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Dispatches per unit: dispatched</text>
+<text x="34" y="226.54999999999998" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">→ on way → arrived → cleared.</text>
+<line x1="238" y1="154" x2="260" y2="154" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="514" y="114" width="236" height="90.2" rx="8" fill="#eaf5ee" stroke="#8cc29f" stroke-width="1.3"/>
+<text x="524" y="136.825" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">Calls for service (agents)</text>
+<text x="524" y="158.375" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Each historical call appears at</text>
+<text x="524" y="175.25" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">its own time and place and asks</text>
+<text x="524" y="192.125" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">for its recorded number of units.</text>
+<rect x="514" y="218.175" width="236" height="107.0" rx="8" fill="#eaf5ee" stroke="#8cc29f" stroke-width="1.3"/>
+<text x="524" y="241.0" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">Police response units (agents)</text>
+<text x="524" y="262.55" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">1–10 per Basisteam. Dispatched to</text>
+<text x="524" y="279.425" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">calls, drive the fastest route,</text>
+<text x="524" y="296.3" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">stay on scene; when free they</text>
+<text x="524" y="313.175" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">follow the deployment strategy.</text>
+<path d="M 482 385.42499999999995 H 492 V 159.0875 H 512" fill="none" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="24" y="488.95" width="214" height="73.3" rx="8" fill="#eef3f8" stroke="#9db4cc" stroke-width="1.3"/>
+<text x="34" y="511.775" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">Jurisdictions</text>
+<text x="34" y="533.3249999999999" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Police shapefiles of the four</text>
+<text x="34" y="550.1999999999999" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Basisteams in the district.</text>
+<rect x="24" y="576.25" width="214" height="90.2" rx="8" fill="#eef3f8" stroke="#9db4cc" stroke-width="1.3"/>
+<text x="34" y="599.075" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">Street network</text>
+<text x="34" y="620.625" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">OpenStreetMap ‘drive’ network</text>
+<text x="34" y="637.5" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">via OSMnx: segment length,</text>
+<text x="34" y="654.375" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">average speed, one-way.</text>
+<rect x="262" y="488.95" width="220" height="107.7" rx="8" fill="#f3f0fa" stroke="#b3a6d6" stroke-width="1.3"/>
+<text x="272" y="511.775" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">Build the road network per</text>
+<text x="272" y="529.3249999999999" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">Basisteam</text>
+<text x="272" y="550.875" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Drivable roads within each</text>
+<text x="272" y="567.75" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Basisteam boundary, with length,</text>
+<text x="272" y="584.625" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">speed and direction per segment.</text>
+<line x1="238" y1="525.6" x2="260" y2="525.6" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 238 621.3375 H 250 V 582.675 H 260" fill="none" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="514" y="339.225" width="236" height="107.0" rx="8" fill="#eaf5ee" stroke="#8cc29f" stroke-width="1.3"/>
+<text x="524" y="362.05" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">Environment</text>
+<text x="524" y="383.6" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">The four Basisteam road networks.</text>
+<text x="524" y="400.475" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">1 tick = 1 second; a run covers</text>
+<text x="524" y="417.35" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">2019 plus 2 days (31,708,801</text>
+<text x="524" y="434.225" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">ticks).</text>
+<path d="M 482 542.8125 H 504 V 392.75 H 512" fill="none" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="506" y="106" width="252" height="348.3" rx="12" fill="none" stroke="#8cc29f" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="514" y="480.27500000000003" width="236" height="123.9" rx="8" fill="#ffffff" stroke="#c9d1d9" stroke-width="1.3"/>
+<text x="524" y="503.1" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">Experiment: varied per run</text>
+<text x="524" y="524.65" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Deployment strategy: random</text>
+<text x="524" y="541.525" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">patrol, stationary, or last</text>
+<text x="524" y="558.4" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">location.</text>
+<text x="524" y="575.275" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Police capacity: 1 to 10 units per</text>
+<text x="524" y="592.15" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Basisteam.</text>
+<line x1="632.0" y1="480.27500000000003" x2="632.0" y2="456.27500000000003" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="782" y="114" width="194" height="123.9" rx="8" fill="#fdf3e6" stroke="#e0b77a" stroke-width="1.3"/>
+<text x="792" y="136.825" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">Dispatch event log</text>
+<text x="792" y="158.375" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">One row per status change:</text>
+<text x="792" y="175.25" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">call sign, incident,</text>
+<text x="792" y="192.125" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">dispatch, tick, status</text>
+<text x="792" y="209.0" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">(dispatched, arrived,</text>
+<text x="792" y="225.875" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">cleared, cancelled).</text>
+<rect x="782" y="257.925" width="194" height="140.8" rx="8" fill="#fdf3e6" stroke="#e0b77a" stroke-width="1.3"/>
+<text x="792" y="280.75" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">Outcomes</text>
+<text x="792" y="302.3" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Per Basisteam × strategy ×</text>
+<text x="792" y="319.175" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">capacity, for priority-1</text>
+<text x="792" y="336.05" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">calls:</text>
+<text x="792" y="352.925" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">• mean response time</text>
+<text x="792" y="369.8" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">• % fast (&lt; 3 min)</text>
+<text x="792" y="386.675" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">• % late (&gt; 13 min)</text>
+<rect x="782" y="412.725" width="194" height="90.2" rx="8" fill="#fdf3e6" stroke="#e0b77a" stroke-width="1.3"/>
+<text x="792" y="435.55" font-size="13.5" fill="#1b1f24" font-weight="600" text-anchor="start">Moderators</text>
+<text x="792" y="457.1" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">Urbanisation (street metres</text>
+<text x="792" y="473.975" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">per km²), call volume per</text>
+<text x="792" y="490.85" font-size="12.5" fill="#57606a" font-weight="normal" text-anchor="start">shift, police capacity.</text>
+<line x1="879.0" y1="237.925" x2="879.0" y2="255.925" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="758" y1="154" x2="780" y2="154" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="24" y="698.425" font-size="11.5" fill="#57606a" font-weight="normal" text-anchor="start">Sources: preprint doi.org/10.21203/rs.3.rs-8031427/v1 (sections 2.1–2.4) and OSF preregistration doi.org/10.17605/OSF.IO/A2QR7.</text>
+</svg>
